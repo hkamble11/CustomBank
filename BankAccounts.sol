@@ -13,7 +13,6 @@ contract BankAccount {
     }
 
     BorrowingStatus public borrowingStatus;
-
     constructor() {
         owner = msg.sender;
     }
